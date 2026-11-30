@@ -1,0 +1,12 @@
+{
+  "model": "BAAI/bge-m3",
+  "mode": "bench",
+  "n": 256,
+  "dim": 1024,
+  "max_seq": 64,
+  "seconds": 1549.18,
+  "items_per_sec": 0.2,
+  "projected_full_corpus_minutes": 14897.0,
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "threads": 16
+}

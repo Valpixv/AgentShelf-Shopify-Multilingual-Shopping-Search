@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "agentshelf/intent.schema.json",
+  "title": "ShoppingIntent",
+  "description": "Structured shopping intent extracted from a buyer's request (EN / Mandarin / Cantonese / code-mixed). Shared contract between data/queries.jsonl gold labels and intent/parse.py output.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["category", "attributes", "price_min", "price_max", "currency", "audience", "occasion", "must_have", "exclude", "language"],
+  "properties": {
+    "category": { "type": ["string", "null"], "description": "Product category in lowercase English, e.g. 'sneakers', 'rain jacket', 'coat'." },
+    "attributes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": { "type": ["string", "null"], "description": "Lowercase English colour, e.g. 'black', 'light'." },
+        "size": { "type": ["string", "null"], "description": "Size as written, normalized, e.g. '8', 'M', 'XL'." },
+        "material": { "type": ["string", "null"], "description": "Lowercase English material, e.g. 'cotton', 'leather'." },
+        "style": { "type": ["string", "null"], "description": "Lowercase English style words, e.g. 'minimalist', 'oversized'." }
+      }
+    },
+    "price_min": { "type": ["number", "null"] },
+    "price_max": { "type": ["number", "null"] },
+    "currency": { "type": ["string", "null"], "description": "ISO 4217 code. Default 'CAD' when a price is given with no currency." },
+    "audience": { "type": ["string", "null"], "enum": ["women", "men", "kids", "baby", "unisex", null] },
+    "occasion": { "type": ["string", "null"], "description": "Lowercase English, e.g. 'wedding', 'birthday gift', 'hiking'." },
+    "must_have": { "type": "array", "items": { "type": "string" }, "description": "Lowercase English required features, e.g. ['waterproof']." },
+    "exclude": { "type": "array", "items": { "type": "string" }, "description": "Lowercase English things the buyer does NOT want, e.g. ['leather']." },
+    "language": { "type": "string", "enum": ["en", "zh", "yue", "mixed"], "description": "en = English, zh = Mandarin (Simplified or Traditional), yue = Cantonese, mixed = code-mixed English + Chinese." }
+  }
+}

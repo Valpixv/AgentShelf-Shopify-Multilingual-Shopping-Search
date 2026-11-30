@@ -1,0 +1,12 @@
+{
+  "queries": 300,
+  "errors": {
+    "B": 0,
+    "C": 0
+  },
+  "client_stats": {
+    "cache_hits": 113,
+    "network_calls": 487
+  },
+  "k": 25
+}

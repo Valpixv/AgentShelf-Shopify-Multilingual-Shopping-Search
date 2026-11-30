@@ -1,0 +1,103 @@
+real base=146702 dim=384 queries=1000 text-queries=300
+synthetic: target cos(variant,parent)=0.9904 sigma=0.00713
+
+=== N=146,702 (synthetic 0) exact kNN 1000q: 0.90s; synthetic share of GT top-10: items=0.000 text=0.0
+  M=32 efC=200: build 35.4s (4,143 vec/s, 16 threads) index 253 MB, RSS +255 MB
+  item->item queries (held-out ABO items):
+    ef=  10 recall@10=0.9139 (tie-aware 0.9305) p50=0.099ms p95=0.208ms
+    ef=  16 recall@10=0.9402 (tie-aware 0.9567) p50=0.113ms p95=0.187ms
+    ef=  32 recall@10=0.9572 (tie-aware 0.9736) p50=0.166ms p95=0.283ms
+    ef=  64 recall@10=0.9760 (tie-aware 0.9919) p50=0.274ms p95=0.512ms
+    ef= 128 recall@10=0.9821 (tie-aware 0.9979) p50=0.478ms p95=0.814ms
+    ef= 256 recall@10=0.9827 (tie-aware 0.9984) p50=0.905ms p95=1.562ms
+    ef= 512 recall@10=0.9832 (tie-aware 0.9989) p50=1.963ms p95=3.367ms
+  text->item queries (AgentShelf shopping queries):
+    ef=  10 recall@10=0.5350 (tie-aware 0.5410) p50=0.094ms p95=0.185ms
+    ef=  16 recall@10=0.6397 (tie-aware 0.6480) p50=0.117ms p95=0.206ms
+    ef=  32 recall@10=0.7657 (tie-aware 0.7730) p50=0.183ms p95=0.307ms
+    ef=  64 recall@10=0.8617 (tie-aware 0.8690) p50=0.306ms p95=0.491ms
+    ef= 128 recall@10=0.9247 (tie-aware 0.9323) p50=0.543ms p95=0.838ms
+    ef= 256 recall@10=0.9670 (tie-aware 0.9733) p50=1.071ms p95=1.583ms
+    ef= 512 recall@10=0.9840 (tie-aware 0.9903) p50=2.259ms p95=3.268ms
+
+=== N=500,000 (synthetic 353,298) exact kNN 1000q: 3.32s; synthetic share of GT top-10: items=0.284 text=0.2826666666666667
+  M=32 efC=200: build 147.6s (3,388 vec/s, 16 threads) index 862 MB, RSS +859 MB
+  item->item queries (held-out ABO items):
+    ef=  10 recall@10=0.8991 (tie-aware 0.9100) p50=0.210ms p95=0.465ms
+    ef=  16 recall@10=0.9307 (tie-aware 0.9415) p50=0.251ms p95=0.546ms
+    ef=  32 recall@10=0.9472 (tie-aware 0.9577) p50=0.376ms p95=0.839ms
+    ef=  64 recall@10=0.9696 (tie-aware 0.9798) p50=0.563ms p95=1.250ms
+    ef= 128 recall@10=0.9797 (tie-aware 0.9904) p50=0.914ms p95=1.779ms
+    ef= 256 recall@10=0.9850 (tie-aware 0.9955) p50=1.439ms p95=2.753ms
+    ef= 512 recall@10=0.9883 (tie-aware 0.9989) p50=2.805ms p95=4.595ms
+  text->item queries (AgentShelf shopping queries):
+    ef=  10 recall@10=0.4387 (tie-aware 0.4417) p50=0.192ms p95=0.350ms
+    ef=  16 recall@10=0.5123 (tie-aware 0.5170) p50=0.253ms p95=0.482ms
+    ef=  32 recall@10=0.6610 (tie-aware 0.6673) p50=0.402ms p95=0.770ms
+    ef=  64 recall@10=0.7670 (tie-aware 0.7723) p50=0.562ms p95=1.070ms
+    ef= 128 recall@10=0.8433 (tie-aware 0.8473) p50=1.029ms p95=1.656ms
+    ef= 256 recall@10=0.9113 (tie-aware 0.9150) p50=1.799ms p95=2.642ms
+    ef= 512 recall@10=0.9633 (tie-aware 0.9660) p50=3.387ms p95=5.741ms
+
+=== N=1,000,000 (synthetic 853,298) exact kNN 1000q: 9.10s; synthetic share of GT top-10: items=0.392 text=0.438
+  M=16 efC=100: build 138.2s (7,233 vec/s, 16 threads) index 1,602 MB, RSS +1,601 MB
+  item->item queries (held-out ABO items):
+    ef=  10 recall@10=0.7482 (tie-aware 0.7554) p50=0.167ms p95=0.315ms
+    ef=  16 recall@10=0.8000 (tie-aware 0.8076) p50=0.182ms p95=0.347ms
+    ef=  32 recall@10=0.8569 (tie-aware 0.8642) p50=0.227ms p95=0.430ms
+    ef=  64 recall@10=0.9099 (tie-aware 0.9169) p50=0.410ms p95=0.795ms
+    ef= 128 recall@10=0.9471 (tie-aware 0.9549) p50=0.523ms p95=0.869ms
+    ef= 256 recall@10=0.9716 (tie-aware 0.9791) p50=1.197ms p95=2.024ms
+    ef= 512 recall@10=0.9780 (tie-aware 0.9855) p50=1.961ms p95=3.163ms
+  text->item queries (AgentShelf shopping queries):
+    ef=  10 recall@10=0.2253 (tie-aware 0.2293) p50=0.145ms p95=0.303ms
+    ef=  16 recall@10=0.3033 (tie-aware 0.3070) p50=0.125ms p95=0.202ms
+    ef=  32 recall@10=0.4160 (tie-aware 0.4200) p50=0.272ms p95=0.533ms
+    ef=  64 recall@10=0.5450 (tie-aware 0.5500) p50=0.339ms p95=0.629ms
+    ef= 128 recall@10=0.6743 (tie-aware 0.6797) p50=0.635ms p95=1.086ms
+    ef= 256 recall@10=0.8047 (tie-aware 0.8087) p50=1.103ms p95=1.949ms
+    ef= 512 recall@10=0.8880 (tie-aware 0.8913) p50=2.174ms p95=3.508ms
+  M=32 efC=200: build 309.1s (3,235 vec/s, 16 threads) index 1,724 MB, RSS +1,722 MB
+  item->item queries (held-out ABO items):
+    ef=  10 recall@10=0.8799 (tie-aware 0.8901) p50=0.149ms p95=0.247ms
+    ef=  16 recall@10=0.9135 (tie-aware 0.9237) p50=0.155ms p95=0.254ms
+    ef=  32 recall@10=0.9432 (tie-aware 0.9535) p50=0.215ms p95=0.348ms
+    ef=  64 recall@10=0.9682 (tie-aware 0.9779) p50=0.336ms p95=0.528ms
+    ef= 128 recall@10=0.9798 (tie-aware 0.9896) p50=0.569ms p95=0.848ms
+    ef= 256 recall@10=0.9842 (tie-aware 0.9939) p50=1.050ms p95=1.515ms
+    ef= 512 recall@10=0.9874 (tie-aware 0.9969) p50=2.181ms p95=3.018ms
+  text->item queries (AgentShelf shopping queries):
+    ef=  10 recall@10=0.4100 (tie-aware 0.4133) p50=0.127ms p95=0.230ms
+    ef=  16 recall@10=0.4757 (tie-aware 0.4797) p50=0.162ms p95=0.251ms
+    ef=  32 recall@10=0.6270 (tie-aware 0.6317) p50=0.218ms p95=0.365ms
+    ef=  64 recall@10=0.7407 (tie-aware 0.7443) p50=0.356ms p95=0.562ms
+    ef= 128 recall@10=0.8393 (tie-aware 0.8430) p50=0.590ms p95=0.905ms
+    ef= 256 recall@10=0.9230 (tie-aware 0.9253) p50=1.213ms p95=1.723ms
+    ef= 512 recall@10=0.9587 (tie-aware 0.9613) p50=2.585ms p95=3.303ms
+  concurrency test ef=64:
+    clients=  1 qps=   2842.1 p50=0.336ms p95=0.531ms
+    clients=  2 qps=   4865.7 p50=0.392ms p95=0.635ms
+    clients=  4 qps=   7384.2 p50=0.515ms p95=0.847ms
+    clients=  8 qps=  10423.2 p50=0.728ms p95=1.230ms
+    clients= 16 qps=   9634.9 p50=1.537ms p95=2.932ms
+    clients= 32 qps=   9482.5 p50=2.944ms p95=7.324ms
+  batch: {'ef_search': 64, 'omp_threads': 16, 'batch_size': 1000, 'qps': 9010.1}
+  M=48 efC=400: build 1466.3s (682 vec/s, 16 threads) index 1,846 MB, RSS +1,586 MB
+  item->item queries (held-out ABO items):
+    ef=  10 recall@10=0.9167 (tie-aware 0.9274) p50=0.148ms p95=0.230ms
+    ef=  16 recall@10=0.9417 (tie-aware 0.9523) p50=0.171ms p95=0.319ms
+    ef=  32 recall@10=0.9655 (tie-aware 0.9768) p50=0.224ms p95=0.352ms
+    ef=  64 recall@10=0.9763 (tie-aware 0.9862) p50=0.495ms p95=0.846ms
+    ef= 128 recall@10=0.9851 (tie-aware 0.9949) p50=0.673ms p95=1.061ms
+    ef= 256 recall@10=0.9881 (tie-aware 0.9979) p50=1.064ms p95=1.606ms
+    ef= 512 recall@10=0.9892 (tie-aware 0.9993) p50=2.166ms p95=3.218ms
+  text->item queries (AgentShelf shopping queries):
+    ef=  10 recall@10=0.4817 (tie-aware 0.4840) p50=0.140ms p95=0.249ms
+    ef=  16 recall@10=0.5687 (tie-aware 0.5707) p50=0.163ms p95=0.276ms
+    ef=  32 recall@10=0.6937 (tie-aware 0.6967) p50=0.247ms p95=0.440ms
+    ef=  64 recall@10=0.8097 (tie-aware 0.8133) p50=0.400ms p95=0.639ms
+    ef= 128 recall@10=0.8790 (tie-aware 0.8817) p50=0.671ms p95=1.008ms
+    ef= 256 recall@10=0.9450 (tie-aware 0.9470) p50=1.294ms p95=1.799ms
+    ef= 512 recall@10=0.9743 (tie-aware 0.9757) p50=2.697ms p95=3.343ms
+
+wrote scale/results/scale_report.json

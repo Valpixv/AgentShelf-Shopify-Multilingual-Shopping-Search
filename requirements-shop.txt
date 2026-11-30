@@ -1,0 +1,2 @@
+# shop/ module: Shop MCP client. Needs an MCP SDK that speaks spec 2026-07-28 (stateless, server/discover).
+mcp>=2.3.0

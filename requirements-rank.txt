@@ -1,0 +1,10 @@
+# rank/, baseline/, pipeline/ (systems A/B/C, session re-rank, reports). CPU-only is fine.
+# Tested on Python 3.14.6 / Windows 11 / Ryzen 7 5850U (no GPU).
+-r requirements-shop.txt
+-r requirements-intent.txt
+numpy>=2.0
+torch>=2.9            # CPU wheel; 2.15.0 tested
+sentence-transformers>=5.0   # CrossEncoder (bge-reranker-v2-m3), SentenceTransformer (bge-m3)
+bm25s>=0.2            # system A keyword baseline; 0.3.16 tested
+jieba>=0.42           # Chinese tokenization for BM25
+pytest>=8.0

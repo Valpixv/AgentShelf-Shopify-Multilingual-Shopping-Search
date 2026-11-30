@@ -1,0 +1,22 @@
+# Core
+jsonschema>=4.20
+mcp>=2.3.0
+pytest>=8.0
+numpy>=2.0
+scipy>=1.13
+# Ranking (rank/, baseline/, pipeline/)
+bm25s>=0.2
+jieba>=0.42
+torch>=2.9
+sentence-transformers>=5.0
+huggingface-hub>=0.25
+tokenizers>=0.20
+# Evaluation
+ranx==0.3.21
+# Scale test (scale/)
+faiss-cpu>=1.9
+onnxruntime>=1.20
+matplotlib>=3.8
+psutil>=5.9
+# Only to re-sample ESCI queries
+pyarrow>=15

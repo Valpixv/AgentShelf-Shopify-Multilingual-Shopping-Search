@@ -1,0 +1,378 @@
+{
+ "metric_version": 2,
+ "grader": "eval/grader.py (independent of system C's filter); gold intents; prices in CAD",
+ "at": 5,
+ "definitions": {
+  "strict": "% of top-5 results passing every checkable constraint (unknown counts as not met)",
+  "lenient": "% of top-5 results with no failed constraint (unknown counts as met)",
+  "unknown": "% of top-5 results with an unknown and no fail",
+  "success": "% of queries with at least one top-5 result passing every constraint",
+  "success_rel": "% of judged queries whose top 5 has a constraint-passing result judged relevant (rel >= 2)",
+  "top1_violation": "% of queries whose top result breaks a stated constraint"
+ },
+ "systems": {
+  "A": {
+   "all": {
+    "strict": 31.0,
+    "lenient": 61.2,
+    "unknown": 30.2,
+    "success": 51.3,
+    "success_rel": 45.8,
+    "top1_violation": 39.3,
+    "n_queries": 300
+   },
+   "en": {
+    "strict": 43.8,
+    "lenient": 64.0,
+    "unknown": 20.2,
+    "success": 63.0,
+    "success_rel": 65.0,
+    "top1_violation": 40.0,
+    "n_queries": 100
+   },
+   "mixed": {
+    "strict": 28.6,
+    "lenient": 51.4,
+    "unknown": 22.7,
+    "success": 52.3,
+    "success_rel": 59.1,
+    "top1_violation": 50.0,
+    "n_queries": 44
+   },
+   "yue": {
+    "strict": 24.6,
+    "lenient": 64.6,
+    "unknown": 40.0,
+    "success": 46.4,
+    "success_rel": 27.3,
+    "top1_violation": 35.7,
+    "n_queries": 56
+   },
+   "zh": {
+    "strict": 22.8,
+    "lenient": 60.8,
+    "unknown": 38.0,
+    "success": 42.0,
+    "success_rel": 37.5,
+    "top1_violation": 36.0,
+    "n_queries": 100
+   }
+  },
+  "B": {
+   "all": {
+    "strict": 26.1,
+    "lenient": 58.7,
+    "unknown": 32.6,
+    "success": 44.7,
+    "success_rel": 40.6,
+    "top1_violation": 40.3,
+    "n_queries": 300
+   },
+   "en": {
+    "strict": 34.2,
+    "lenient": 60.2,
+    "unknown": 26.0,
+    "success": 52.0,
+    "success_rel": 55.0,
+    "top1_violation": 39.0,
+    "n_queries": 100
+   },
+   "mixed": {
+    "strict": 21.8,
+    "lenient": 51.4,
+    "unknown": 29.5,
+    "success": 40.9,
+    "success_rel": 50.0,
+    "top1_violation": 50.0,
+    "n_queries": 44
+   },
+   "yue": {
+    "strict": 23.6,
+    "lenient": 62.1,
+    "unknown": 38.6,
+    "success": 44.6,
+    "success_rel": 27.3,
+    "top1_violation": 33.9,
+    "n_queries": 56
+   },
+   "zh": {
+    "strict": 21.2,
+    "lenient": 58.4,
+    "unknown": 37.2,
+    "success": 39.0,
+    "success_rel": 34.4,
+    "top1_violation": 41.0,
+    "n_queries": 100
+   }
+  },
+  "C": {
+   "all": {
+    "strict": 43.4,
+    "lenient": 83.7,
+    "unknown": 40.3,
+    "success": 62.0,
+    "success_rel": 58.3,
+    "top1_violation": 13.7,
+    "n_queries": 300
+   },
+   "en": {
+    "strict": 50.6,
+    "lenient": 86.0,
+    "unknown": 35.4,
+    "success": 70.0,
+    "success_rel": 65.0,
+    "top1_violation": 11.0,
+    "n_queries": 100
+   },
+   "mixed": {
+    "strict": 37.3,
+    "lenient": 85.5,
+    "unknown": 48.2,
+    "success": 56.8,
+    "success_rel": 72.7,
+    "top1_violation": 11.4,
+    "n_queries": 44
+   },
+   "yue": {
+    "strict": 40.7,
+    "lenient": 81.8,
+    "unknown": 41.1,
+    "success": 55.4,
+    "success_rel": 40.9,
+    "top1_violation": 17.9,
+    "n_queries": 56
+   },
+   "zh": {
+    "strict": 40.4,
+    "lenient": 81.6,
+    "unknown": 41.2,
+    "success": 60.0,
+    "success_rel": 56.2,
+    "top1_violation": 15.0,
+    "n_queries": 100
+   }
+  }
+ },
+ "paired_differences": {
+  "C-B": {
+   "strict": {
+    "mean_pp": 17.3,
+    "ci95_pp": [
+     14.0,
+     20.7
+    ],
+    "n": 300
+   },
+   "success": {
+    "mean_pp": 17.3,
+    "ci95_pp": [
+     13.0,
+     22.0
+    ],
+    "n": 300
+   },
+   "top1_violation": {
+    "mean_pp": -26.7,
+    "ci95_pp": [
+     -32.7,
+     -21.0
+    ],
+    "n": 300
+   },
+   "unknown": {
+    "mean_pp": 7.7,
+    "ci95_pp": [
+     4.1,
+     11.4
+    ],
+    "n": 300
+   }
+  },
+  "C-A": {
+   "strict": {
+    "mean_pp": 12.4,
+    "ci95_pp": [
+     9.3,
+     15.6
+    ],
+    "n": 300
+   },
+   "success": {
+    "mean_pp": 10.7,
+    "ci95_pp": [
+     7.0,
+     14.7
+    ],
+    "n": 300
+   },
+   "top1_violation": {
+    "mean_pp": -25.7,
+    "ci95_pp": [
+     -31.3,
+     -20.0
+    ],
+    "n": 300
+   },
+   "unknown": {
+    "mean_pp": 10.1,
+    "ci95_pp": [
+     6.3,
+     13.8
+    ],
+    "n": 300
+   }
+  }
+ },
+ "by_constraint": {
+  "A": {
+   "audience": {
+    "pass": 641,
+    "fail": 12,
+    "unknown": 217,
+    "n": 870
+   },
+   "category": {
+    "pass": 1219,
+    "fail": 48,
+    "unknown": 158,
+    "n": 1425
+   },
+   "colour": {
+    "pass": 219,
+    "fail": 20,
+    "unknown": 56,
+    "n": 295
+   },
+   "exclude": {
+    "pass": 94,
+    "fail": 178,
+    "unknown": 223,
+    "n": 495
+   },
+   "material": {
+    "pass": 119,
+    "fail": 46,
+    "unknown": 35,
+    "n": 200
+   },
+   "must": {
+    "pass": 221,
+    "fail": 3,
+    "unknown": 126,
+    "n": 350
+   },
+   "price": {
+    "pass": 136,
+    "fail": 160,
+    "unknown": 4,
+    "n": 300
+   },
+   "size": {
+    "pass": 142,
+    "fail": 196,
+    "unknown": 82,
+    "n": 420
+   }
+  },
+  "B": {
+   "audience": {
+    "pass": 606,
+    "fail": 12,
+    "unknown": 252,
+    "n": 870
+   },
+   "category": {
+    "pass": 1202,
+    "fail": 46,
+    "unknown": 177,
+    "n": 1425
+   },
+   "colour": {
+    "pass": 221,
+    "fail": 26,
+    "unknown": 48,
+    "n": 295
+   },
+   "exclude": {
+    "pass": 73,
+    "fail": 156,
+    "unknown": 266,
+    "n": 495
+   },
+   "material": {
+    "pass": 121,
+    "fail": 49,
+    "unknown": 30,
+    "n": 200
+   },
+   "must": {
+    "pass": 201,
+    "fail": 6,
+    "unknown": 143,
+    "n": 350
+   },
+   "price": {
+    "pass": 85,
+    "fail": 213,
+    "unknown": 2,
+    "n": 300
+   },
+   "size": {
+    "pass": 146,
+    "fail": 199,
+    "unknown": 75,
+    "n": 420
+   }
+  },
+  "C": {
+   "audience": {
+    "pass": 711,
+    "fail": 10,
+    "unknown": 149,
+    "n": 870
+   },
+   "category": {
+    "pass": 1273,
+    "fail": 42,
+    "unknown": 110,
+    "n": 1425
+   },
+   "colour": {
+    "pass": 264,
+    "fail": 21,
+    "unknown": 10,
+    "n": 295
+   },
+   "exclude": {
+    "pass": 108,
+    "fail": 39,
+    "unknown": 348,
+    "n": 495
+   },
+   "material": {
+    "pass": 154,
+    "fail": 27,
+    "unknown": 19,
+    "n": 200
+   },
+   "must": {
+    "pass": 226,
+    "fail": 6,
+    "unknown": 118,
+    "n": 350
+   },
+   "price": {
+    "pass": 290,
+    "fail": 0,
+    "unknown": 10,
+    "n": 300
+   },
+   "size": {
+    "pass": 192,
+    "fail": 125,
+    "unknown": 103,
+    "n": 420
+   }
+  }
+ }
+}

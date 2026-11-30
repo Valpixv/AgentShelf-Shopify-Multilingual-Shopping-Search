@@ -1,0 +1,14 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "mode": "full",
+  "n": 147702,
+  "dim": 384,
+  "max_seq": 48,
+  "seconds": 3374.0,
+  "items_per_sec": 43.8,
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "backend": "ort",
+  "threads": 8,
+  "batch": 128,
+  "file": ".cache\\scale\\emb_multilingual-e5-small.npy"
+}

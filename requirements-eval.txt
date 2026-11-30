@@ -1,0 +1,4 @@
+numpy>=2.0
+scipy>=1.13
+ranx==0.3.21  # optional cross-check; benchmark.py has its own metric implementation
+pytest>=8

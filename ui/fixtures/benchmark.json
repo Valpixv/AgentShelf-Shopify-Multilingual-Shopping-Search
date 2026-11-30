@@ -1,0 +1,147 @@
+{
+  "source": "fixture",
+  "generated_at": "2026-11-26T14:03:29",
+  "notes": "Fixture built by ui/scripts/build_fixtures.py from live Shop MCP results for 28 queries. No relevance judgments yet, so NDCG/Recall/MRR are absent. Latencies include cache hits. Cost is $0 because the rules intent parser and Shop MCP search are free.",
+  "systems": {
+    "A": "Keyword baseline",
+    "B": "Shop Catalog (raw query)",
+    "C": "AgentShelf (intent + normalized query + constraint filter)"
+  },
+  "rows": [
+    {
+      "system": "A",
+      "language": "all",
+      "n_queries": 28,
+      "constraint_sat@5": 0.4357,
+      "latency_p50_ms": 3.0,
+      "latency_p95_ms": 3.0,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "A",
+      "language": "en",
+      "n_queries": 7,
+      "constraint_sat@5": 0.2571,
+      "latency_p50_ms": 3.0,
+      "latency_p95_ms": 3.0,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "A",
+      "language": "zh",
+      "n_queries": 7,
+      "constraint_sat@5": 0.1429,
+      "latency_p50_ms": 3.0,
+      "latency_p95_ms": 3.0,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "A",
+      "language": "yue",
+      "n_queries": 7,
+      "constraint_sat@5": 0.7714,
+      "latency_p50_ms": 3.0,
+      "latency_p95_ms": 3.0,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "A",
+      "language": "mixed",
+      "n_queries": 7,
+      "constraint_sat@5": 0.5714,
+      "latency_p50_ms": 3.0,
+      "latency_p95_ms": 3.0,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "B",
+      "language": "all",
+      "n_queries": 28,
+      "constraint_sat@5": 0.35,
+      "latency_p50_ms": 39.0,
+      "latency_p95_ms": 72.2,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "B",
+      "language": "en",
+      "n_queries": 7,
+      "constraint_sat@5": 0.1429,
+      "latency_p50_ms": 38.8,
+      "latency_p95_ms": 49.7,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "B",
+      "language": "zh",
+      "n_queries": 7,
+      "constraint_sat@5": 0.0286,
+      "latency_p50_ms": 41.3,
+      "latency_p95_ms": 76.5,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "B",
+      "language": "yue",
+      "n_queries": 7,
+      "constraint_sat@5": 0.7714,
+      "latency_p50_ms": 33.2,
+      "latency_p95_ms": 65.9,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "B",
+      "language": "mixed",
+      "n_queries": 7,
+      "constraint_sat@5": 0.4571,
+      "latency_p50_ms": 41.0,
+      "latency_p95_ms": 53.7,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "C",
+      "language": "all",
+      "n_queries": 28,
+      "constraint_sat@5": 1.0,
+      "latency_p50_ms": 48.8,
+      "latency_p95_ms": 106.9,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "C",
+      "language": "en",
+      "n_queries": 7,
+      "constraint_sat@5": 1.0,
+      "latency_p50_ms": 15.5,
+      "latency_p95_ms": 92.2,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "C",
+      "language": "zh",
+      "n_queries": 7,
+      "constraint_sat@5": 1.0,
+      "latency_p50_ms": 20.9,
+      "latency_p95_ms": 128.6,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "C",
+      "language": "yue",
+      "n_queries": 7,
+      "constraint_sat@5": 1.0,
+      "latency_p50_ms": 45.8,
+      "latency_p95_ms": 61.2,
+      "cost_per_1k_usd": 0.0
+    },
+    {
+      "system": "C",
+      "language": "mixed",
+      "n_queries": 7,
+      "constraint_sat@5": 1.0,
+      "latency_p50_ms": 52.0,
+      "latency_p95_ms": 88.7,
+      "cost_per_1k_usd": 0.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "mode": "bench",
+  "n": 2048,
+  "dim": 384,
+  "max_seq": 64,
+  "seconds": 61.36,
+  "items_per_sec": 33.4,
+  "projected_full_corpus_minutes": 73.8,
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "backend": "ort",
+  "threads": 8,
+  "batch": 128
+}

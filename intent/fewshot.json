@@ -1,0 +1,34 @@
+[
+  {
+    "text": "waterproof rain jacket for women, size M, under $120, no fur",
+    "intent": {"category": "rain jacket", "attributes": {"color": null, "size": "M", "material": null, "style": null}, "price_min": null, "price_max": 120, "currency": "CAD", "audience": "women", "occasion": null, "must_have": ["waterproof"], "exclude": ["fur"], "language": "en"}
+  },
+  {
+    "text": "a minimalist leather watch for my dad's birthday, $200-$400",
+    "intent": {"category": "watch", "attributes": {"color": null, "size": null, "material": "leather", "style": "minimalist"}, "price_min": 200, "price_max": 400, "currency": "CAD", "audience": "men", "occasion": "birthday gift", "must_have": [], "exclude": [], "language": "en"}
+  },
+  {
+    "text": "我想买一件白色的纯棉衬衫，上班穿，两百元以内",
+    "intent": {"category": "shirt", "attributes": {"color": "white", "size": null, "material": "cotton", "style": null}, "price_min": null, "price_max": 200, "currency": "CAD", "audience": null, "occasion": "work", "must_have": [], "exclude": [], "language": "zh"}
+  },
+  {
+    "text": "兒童保暖手套，不要粉紅色",
+    "intent": {"category": "gloves", "attributes": {"color": null, "size": null, "material": null, "style": null}, "price_min": null, "price_max": null, "currency": null, "audience": "kids", "occasion": null, "must_have": ["warm"], "exclude": ["pink"], "language": "zh"}
+  },
+  {
+    "text": "有冇啱行山著嘅防水波鞋？四十二碼，唔要網面",
+    "intent": {"category": "sneakers", "attributes": {"color": null, "size": "42", "material": null, "style": null}, "price_min": null, "price_max": null, "currency": null, "audience": null, "occasion": "hiking", "must_have": ["waterproof"], "exclude": ["mesh"], "language": "yue"}
+  },
+  {
+    "text": "想送俾男朋友一個啡色銀包，五十蚊以上",
+    "intent": {"category": "wallet", "attributes": {"color": "brown", "size": null, "material": null, "style": null}, "price_min": 50, "price_max": null, "currency": "CAD", "audience": "men", "occasion": "gift", "must_have": [], "exclude": [], "language": "yue"}
+  },
+  {
+    "text": "搵條 vintage 嘅 denim skirt，唔要太短，budget 80",
+    "intent": {"category": "skirt", "attributes": {"color": null, "size": null, "material": "denim", "style": "vintage"}, "price_min": null, "price_max": 80, "currency": "CAD", "audience": null, "occasion": null, "must_have": [], "exclude": [], "language": "mixed"}
+  },
+  {
+    "text": "black 嘅 tote bag 返工用, no logo",
+    "intent": {"category": "tote bag", "attributes": {"color": "black", "size": null, "material": null, "style": null}, "price_min": null, "price_max": null, "currency": null, "audience": null, "occasion": "work", "must_have": [], "exclude": ["logo"], "language": "mixed"}
+  }
+]

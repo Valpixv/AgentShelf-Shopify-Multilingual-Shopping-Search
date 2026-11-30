@@ -1,0 +1,3 @@
+# Intent layer (intent/, eval/intent_eval.py). HTTP for the LLM backend uses the stdlib only.
+jsonschema>=4.20
+pytest>=8.0

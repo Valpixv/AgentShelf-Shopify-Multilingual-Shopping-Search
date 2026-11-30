@@ -1,0 +1,6 @@
+{
+  "A_wall_s": 5.33,
+  "C_wall_s": 252.26,
+  "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "reranker_load_ms": 21158
+}

@@ -1,0 +1,355 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), var(--font-noto-hk), "PingFang HK", "PingFang SC", "Hiragino Sans GB", "Microsoft JhengHei", "Microsoft YaHei", "Noto Sans CJK TC", sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans), var(--font-noto-hk), "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-pass: var(--pass);
+  --color-fail: var(--fail);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --brand: oklch(0.47 0.13 265);
+  --brand-foreground: oklch(0.985 0 0);
+  --pass: oklch(0.55 0.13 155);
+  --fail: oklch(0.577 0.2 27);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --brand: oklch(0.72 0.12 265);
+  --brand-foreground: oklch(0.18 0 0);
+  --pass: oklch(0.72 0.14 155);
+  --fail: oklch(0.7 0.17 25);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+/* ==========================================================================
+   Glass layer: Claude UI Kit (graphite canvas, slate glass, cobalt actions,
+   cyan focus). Assets live in /public/glass. Motion follows MOTION.md.
+   ========================================================================== */
+:root:root, :root:root .dark {
+  color-scheme: dark;
+  --background: #101620;
+  --foreground: #f2f6fc;
+  --card: rgb(32 44 60 / 0.55);
+  --card-foreground: #f2f6fc;
+  --popover: rgb(22 32 45 / 0.92);
+  --popover-foreground: #f2f6fc;
+  --muted: rgb(48 64 86 / 0.55);
+  --muted-foreground: #b8c6d6;
+  --secondary: rgb(48 64 86 / 0.7);
+  --secondary-foreground: #f2f6fc;
+  --accent: rgb(120 239 245 / 0.12);
+  --accent-foreground: #f2f6fc;
+  --border: rgb(200 251 255 / 0.18);
+  --input: rgb(200 251 255 / 0.22);
+  --ring: #78eff5;
+  --primary: #3d6df0;
+  --primary-foreground: #ffffff;
+  --destructive: #ff8a95;
+  --ok: #9ce4bd;
+  --warn: #ffcf84;
+  --danger: #ffb7bd;
+  --glass-ease: cubic-bezier(.2, .8, .2, 1);
+  /* AgentShelf state colours, bright enough for the dark glass */
+  --brand: #8fb0ff;
+  --brand-foreground: #0d1626;
+  --pass: #7fe0a8;
+  --fail: #ff9aa4;
+  --muted-foreground: #c7d3e1;
+}
+
+html { background: #0d141d; }
+body {
+  background:
+    linear-gradient(115deg, rgb(9 14 22 / .62), rgb(9 14 22 / .35) 55%, rgb(9 14 22 / .5)),
+    #0d141d url("/glass/background.png") center / cover fixed no-repeat;
+  color: var(--foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ambient bubbles: slow drifting light orbs behind everything */
+body::before, body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: .55;
+}
+body::before {
+  width: 42vmax; height: 42vmax; left: -12vmax; top: -14vmax;
+  background: radial-gradient(circle at 35% 35%, #7fd8ff55, #2a5bd922 55%, transparent 70%);
+  animation: glass-drift-a 26s ease-in-out infinite alternate;
+}
+body::after {
+  width: 36vmax; height: 36vmax; right: -10vmax; bottom: -12vmax;
+  background: radial-gradient(circle at 60% 40%, #78eff544, #3d6df022 55%, transparent 70%);
+  animation: glass-drift-b 32s ease-in-out infinite alternate;
+}
+@keyframes glass-drift-a { to { transform: translate(14vmax, 10vmax) scale(1.15); } }
+@keyframes glass-drift-b { to { transform: translate(-12vmax, -8vmax) scale(1.1); } }
+
+/* glass panel (cards, nav, inspectors) */
+.glass-panel:not(.sticky):not(.fixed) { position: relative; }
+.glass-panel {
+  isolation: isolate;
+  background: linear-gradient(140deg, rgb(57 73 89 / .55), rgb(20 33 45 / .78)) !important;
+  border: 1px solid rgb(200 251 255 / .26) !important;
+  border-radius: 18px;
+  backdrop-filter: blur(22px) saturate(125%);
+  -webkit-backdrop-filter: blur(22px) saturate(125%);
+  box-shadow: inset 1px 1px 1px #f4ffff40, inset -1px -2px 3px #7ee9ed26, 0 14px 32px #050b1480;
+  animation: glass-enter 320ms var(--glass-ease) both;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+.glass-panel::before {
+  content: "";
+  position: absolute; inset: 0; z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background: url("/glass/smoke-panel.png") center / 100% 100%;
+  opacity: .28;
+}
+.glass-panel:hover { border-color: rgb(200 251 255 / .38) !important; }
+.glass-nav { border-radius: 0 22px 22px 0; animation: none; }
+
+/* porcelain surface for the object under inspection */
+.glass-inspect {
+  background: #edf2fa !important;
+  color: #182334;
+  border-radius: 14px;
+  box-shadow: inset 0 1px 1px #fff, 0 8px 18px #08142140;
+}
+
+/* buttons: live text above material skins */
+.glass-btn {
+  position: relative;
+  transition: transform 120ms ease, filter 120ms ease, box-shadow 160ms ease;
+}
+.glass-btn:hover:not(:disabled) { filter: brightness(1.1); }
+.glass-btn:active:not(:disabled) { transform: scale(.98); }
+.glass-primary {
+  background: #2556d9 url("/glass/cobalt-pill.png") center / 100% 100% !important;
+  color: #fff !important;
+  border: 1px solid #8fb0ff99 !important;
+  box-shadow: inset 0 1px 1px #ffffffaa, 0 6px 16px #1a3fa855;
+}
+.glass-pearl {
+  background: #dae3ec url("/glass/pearl-pill.png") center / 100% 100% !important;
+  color: #15263a !important;
+  border: 1px solid #ffffffaa !important;
+}
+.glass-smoke {
+  background: rgb(48 64 86 / .55) !important;
+  border: 1px solid rgb(200 251 255 / .26) !important;
+  backdrop-filter: blur(12px);
+}
+
+/* inputs */
+.glass-panel input:not([type=checkbox]):not([type=range]),
+.glass-panel textarea, .glass-panel select, .glass-field {
+  background: rgb(16 35 50 / .55) !important;
+  border-color: rgb(189 212 233 / .35) !important;
+  color: #f2f6ff;
+  box-shadow: inset 0 2px 5px #07101e66;
+}
+
+/* tables: flat rows with separators, gentle hover */
+.glass-panel table tr { transition: background-color 160ms ease; }
+.glass-panel tbody tr:hover { background: rgb(120 239 245 / .06); }
+
+/* selected object: cyan rim */
+.glass-selected { box-shadow: 0 0 0 2px #78eff5, 0 0 18px #78eff555 !important; }
+
+/* keyboard focus always visible */
+:focus-visible { outline: 3px solid #78eff5 !important; outline-offset: 3px; }
+
+/* motion */
+.glass-enter { animation: glass-enter 320ms var(--glass-ease) both; }
+.glass-loading { animation: glass-spin 2s linear infinite; }
+@keyframes glass-enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes glass-spin { to { transform: rotate(360deg); } }
+.glass-stagger > * { animation: glass-enter 360ms var(--glass-ease) both; }
+.glass-stagger > *:nth-child(2) { animation-delay: 50ms; }
+.glass-stagger > *:nth-child(3) { animation-delay: 100ms; }
+.glass-stagger > *:nth-child(4) { animation-delay: 150ms; }
+.glass-stagger > *:nth-child(n+5) { animation-delay: 200ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after, .glass-panel, .glass-enter, .glass-loading, .glass-stagger > * { animation: none !important; }
+  .glass-btn, .glass-panel { transition: none; }
+}
+@media (max-width: 640px) {
+  .glass-panel { border-radius: 14px; }
+}
+/* Shared readable colors for the three live glass UIs. */
+:root:root, :root:root .dark {
+  --brand: #a9c9ff;
+  --brand-foreground: #142238;
+  --pass: #a5edc5;
+  --fail: #ffb7bd;
+}
+
+/* Link text needs a lighter blue than the cobalt button face. */
+.text-primary { color: #a9c9ff; }
+.hover\:text-primary:hover { color: #c9ddff; }
+.glass-smoke { color: #f2f6fc; }
+input::placeholder, textarea::placeholder { color: #b8c6d6; opacity: 1; }
+select option { background: #16202d; color: #f2f6fc; }
+
+/* Local tokens allow light inspectors to contain muted and status text. */
+.glass-inspect {
+  color-scheme: light;
+  --foreground: #182334;
+  --card-foreground: #182334;
+  --muted-foreground: #46566a;
+  --ok: #17613b;
+  --warn: #754800;
+  --danger: #a52635;
+  --pass: #17613b;
+  --fail: #a52635;
+  --brand: #244f9c;
+  --brand-foreground: #ffffff;
+  color: #182334;
+}
+.glass-inspect .text-primary { color: #244f9c; }
+.glass-inspect .hover\:text-primary:hover { color: #153a79; }
+.glass-inspect :focus-visible, .glass-pearl:focus-visible {
+  outline-color: #13529a !important;
+}
+.glass-inspect input::placeholder, .glass-inspect textarea::placeholder {
+  color: #46566a;
+}
+.glass-panel .glass-inspect input:not([type=checkbox]):not([type=range]),
+.glass-panel .glass-inspect textarea,
+.glass-panel .glass-inspect select {
+  background: #f6f8fc !important;
+  color: #182334;
+  box-shadow: inset 0 1px 3px #18233422;
+}
+
+
+/* readability on glass (AgentShelf) */
+.glass-panel, .glass-panel * { text-shadow: none; }
+details > summary { color: var(--muted-foreground); }
+code, pre, kbd { color: #e6eefb; }
+pre { background: rgb(8 14 22 / .55) !important; }
